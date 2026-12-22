@@ -1,6 +1,6 @@
 cask "margin-chat" do
-  version "0.1.6"
-  sha256 "13e803fea2d3529700839ec6216a71bcf71b40beb1eb8c0692624612bd2e6024"
+  version "0.1.7"
+  sha256 "59c8e53071bbba5817c3ac9aac0810b5169e72b5d9336ed388cde4f55890590f"
 
   url "https://github.com/jmsundin/margin-chat/releases/download/desktop-v#{version}/Margin-Chat-#{version}-mac-universal.dmg",
       verified: "github.com/jmsundin/margin-chat/"
